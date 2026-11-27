@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+users.json
+*.sqlite
+*.db
+*.log
+*.pem
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Backend secrets / certificates
+backend/.env
+backend/*.pem
